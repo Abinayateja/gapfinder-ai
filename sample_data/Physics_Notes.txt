@@ -1,0 +1,46 @@
+Unit 1: Kinematics
+
+1.1 Distance and displacement
+Distance is the total length of the path travelled by a body and it is a scalar quantity. Displacement is the shortest straight line from the initial position to the final position and it is a vector quantity. A body that returns to its starting point has zero displacement even though the distance travelled is not zero. The magnitude of displacement is never greater than the distance travelled.
+
+1.2 Speed, velocity and acceleration
+Speed is the distance travelled per unit time and has no direction. Velocity is the rate of change of displacement and has both magnitude and direction. Acceleration is the rate of change of velocity with time and is measured in metres per second squared. A body moving in a circle at constant speed is still accelerating because its direction of velocity keeps changing.
+
+1.3 Equations of uniform motion
+For uniform acceleration three equations connect initial velocity, final velocity, acceleration, time and displacement. The first equation states that final velocity equals initial velocity plus acceleration multiplied by time. The second equation gives displacement as initial velocity times time plus half of acceleration times time squared. The third equation states that the square of final velocity equals the square of initial velocity plus twice the product of acceleration and displacement. These equations are valid only when the acceleration stays constant throughout the motion.Unit 2: Laws of Motion
+
+2.1 Newton's first law and inertia
+Newton's first law says that a body stays at rest or in uniform motion in a straight line unless an external unbalanced force acts on it. This tendency of a body to resist any change in its state of motion is called inertia. The mass of a body is a measure of its inertia, so a heavier body is harder to start or stop. Passengers jerk forward when a bus brakes suddenly because of the inertia of motion.
+
+2.2 Newton's second law and momentum
+Momentum is the product of the mass and the velocity of a body and it is a vector quantity. Newton's second law states that the rate of change of momentum is directly proportional to the applied force and takes place in the direction of the force. For a body of constant mass this gives the relation force equals mass multiplied by acceleration. The SI unit of force is the newton, which is the force that gives a mass of one kilogram an acceleration of one metre per second squared.
+
+2.3 Newton's third law and friction
+Newton's third law states that to every action there is an equal and opposite reaction, and the two forces act on different bodies. A rocket moves forward because the exhaust gases are pushed backward with an equal force. Friction is a contact force that opposes the relative motion between two surfaces. Static friction is greater than kinetic friction, which is why it is harder to start pushing a heavy box than to keep it sliding.Unit 3: Work, Energy and Power
+
+3.1 Work done by a force
+Work is done when a force produces displacement in the direction of the force. It is calculated as force multiplied by displacement multiplied by the cosine of the angle between them. Work is a scalar quantity and its SI unit is the joule. When the force is perpendicular to the displacement, as with a body moving in a circle, the work done is zero.
+
+3.2 Kinetic and potential energy
+Kinetic energy is the energy a body has because of its motion and equals half of mass times velocity squared. Potential energy is the energy stored because of position or configuration, and gravitational potential energy equals mass times gravitational acceleration times height. The work energy theorem states that the work done on a body equals the change in its kinetic energy. Doubling the velocity of a body makes its kinetic energy four times larger.
+
+3.3 Power and conservation of energy
+Power is the rate at which work is done and its SI unit is the watt, which equals one joule per second. The law of conservation of energy states that energy can neither be created nor destroyed, only changed from one form to another. For a freely falling body the loss of potential energy is equal to the gain in kinetic energy if air resistance is ignored. In a machine the efficiency is the ratio of useful output energy to the total input energy and is always less than one.Unit 4: Thermodynamics
+
+4.1 Temperature and heat
+Temperature is a measure of the average kinetic energy of the molecules of a body and tells us how hot or cold it is. Heat is the energy that flows from a hotter body to a colder body because of a temperature difference. Heat is measured in joules, while temperature is measured in kelvin in the SI system. Two bodies in thermal equilibrium have the same temperature and there is no net flow of heat between them. This idea is stated as the zeroth law of thermodynamics.
+
+4.2 First law of thermodynamics
+The first law of thermodynamics is a statement of conservation of energy for thermal systems. It states that the heat supplied to a system equals the increase in its internal energy plus the work done by the system. In an isothermal process the temperature stays constant, so the internal energy does not change and all the heat absorbed is converted to work. In an adiabatic process no heat enters or leaves the system, so the work done by the gas comes at the cost of its internal energy and the gas cools when it expands. In an isochoric process the volume is constant, so no work is done and all the heat goes into internal energy.
+
+4.3 Second law and heat engines
+The second law of thermodynamics says that heat cannot flow by itself from a colder body to a hotter body. The Kelvin Planck statement says that no engine can convert all the heat it absorbs completely into work. A heat engine absorbs heat from a hot source, converts part of it to work and rejects the remaining heat to a cold sink. The efficiency of an engine is the work done divided by the heat absorbed, and it is always less than one hundred percent. The Carnot engine is an ideal reversible engine and has the maximum possible efficiency between two given temperatures. Entropy is a measure of disorder, and the entropy of an isolated system never decreases.Unit 5: Waves and Oscillations
+
+5.1 Simple harmonic motion
+Simple harmonic motion is a periodic motion in which the restoring force is directly proportional to the displacement and acts toward the mean position. The time taken for one complete oscillation is called the time period and the number of oscillations per second is the frequency. The frequency is the reciprocal of the time period and is measured in hertz. A simple pendulum shows simple harmonic motion for small angles and its time period depends on its length and on gravitational acceleration, but not on the mass of the bob. In simple harmonic motion the speed is maximum at the mean position and zero at the extreme positions.
+
+5.2 Wave properties
+A wave transfers energy from one place to another without transferring matter. In a transverse wave the particles of the medium vibrate perpendicular to the direction of travel of the wave, as in waves on a string. In a longitudinal wave the particles vibrate parallel to the direction of travel and form compressions and rarefactions. The speed of a wave equals the product of its frequency and its wavelength. The amplitude of a wave is the maximum displacement of a particle from its mean position and it decides the energy carried by the wave.
+
+5.3 Sound waves and resonance
+Sound is a longitudinal mechanical wave and it needs a material medium, so it cannot travel through a vacuum. The speed of sound is greater in solids than in liquids and greater in liquids than in gases. Resonance occurs when a body is forced to vibrate at its natural frequency and it then vibrates with a very large amplitude. An echo is heard when sound reflected from a distant surface reaches the ear at least 0.1 second after the original sound. The pitch of a sound depends on its frequency, while its loudness depends on its amplitude.

@@ -1,0 +1,22 @@
+Physics Syllabus (Class 11)
+
+Unit 1: Kinematics
+  - Distance and displacement
+  - Speed, velocity and acceleration
+  - Equations of uniform motion
+Unit 2: Laws of Motion
+  - Newton's first law and inertia
+  - Newton's second law and momentum
+  - Newton's third law and friction
+Unit 3: Work, Energy and Power
+  - Work done by a force
+  - Kinetic and potential energy
+  - Power and conservation of energy
+Unit 4: Thermodynamics
+  - Temperature and heat
+  - First law of thermodynamics
+  - Second law and heat engines
+Unit 5: Waves and Oscillations
+  - Simple harmonic motion
+  - Wave properties
+  - Sound waves and resonance

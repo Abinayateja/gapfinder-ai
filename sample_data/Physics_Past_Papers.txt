@@ -1,0 +1,28 @@
+PHYSICS - Annual Examination 2024
+Time: 3 hours          Maximum Marks: 70
+
+Section A
+1. Define displacement and explain how it differs from distance. [2 marks]
+2. Derive the equation v = u + at for uniformly accelerated motion. [3 marks]
+3. State Newton's second law of motion and define the newton. [2 marks]
+4. Why do passengers fall forward when a moving bus stops suddenly? Explain using inertia. [3 marks]
+5. State the work energy theorem and give one example. [3 marks]
+6. State the first law of thermodynamics. Describe what happens to the internal energy in an adiabatic process. [4 marks]
+7. What is a heat engine? Explain its efficiency and why it can never be 100 percent. [5 marks]
+8. Distinguish between isothermal and adiabatic processes with examples. [4 marks]
+9. Define simple harmonic motion and write the expression for the time period of a simple pendulum. [3 marks]
+
+PHYSICS - Annual Examination 2023
+Time: 3 hours          Maximum Marks: 70
+
+Section A
+1. A car accelerates uniformly from rest. Using the equations of motion, find the distance covered in 5 seconds. [3 marks]
+2. Differentiate between speed and velocity. [2 marks]
+3. State Newton's third law and explain how a rocket moves forward. [3 marks]
+4. Explain the difference between static friction and kinetic friction. [3 marks]
+5. Define power and state its SI unit. [2 marks]
+6. Explain the Kelvin Planck statement of the second law of thermodynamics. [3 marks]
+7. Explain the term entropy and the zeroth law of thermodynamics. [4 marks]
+8. State the first law of thermodynamics and apply it to an isothermal process. [4 marks]
+9. Distinguish between transverse and longitudinal waves. [3 marks]
+10. What is resonance? Why can sound not travel through a vacuum? [3 marks]
